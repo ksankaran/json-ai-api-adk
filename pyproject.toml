@@ -1,0 +1,13 @@
+[project]
+name = "json-ai-api-adk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13.3"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-adk>=1.18.0",
+    "litellm>=1.79.3",
+    "pydantic>=2.12.4",
+    "uvicorn>=0.38.0",
+]
